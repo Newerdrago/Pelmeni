@@ -1,0 +1,8 @@
+import game
+
+
+if __name__ == "__main__":
+    try:
+        game.run()
+    except (KeyboardInterrupt, EOFError):
+        print()
