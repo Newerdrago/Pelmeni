@@ -1,2 +1,0 @@
-# Pelmeni
-Game DnD
